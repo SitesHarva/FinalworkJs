@@ -1,0 +1,122 @@
+body{
+    background-color: #f0f8f5;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+
+
+#inputNameValue {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 2px solid #4cafaa;
+    border-radius: 8px;
+    outline: none;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    transition: #4c74af 0.3s;
+}
+#inputNameValue {
+    border-color: #2e787d;
+}
+
+
+.button-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.button{
+    background-color: #4c93af;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.button:hover{
+    background-color: #459da0;
+    transform: translateY(-2px);
+}
+.button:active{
+    transform: translateY(0);
+}
+
+
+
+.list-container{
+    width: 100%;
+    margin-bottom: 15px;
+}
+.list{
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    list-style: none;
+    border: 2px solid #4c82af;
+    border-radius: 8px;
+    max-height: 300px;
+    background-color: #fff;
+    overflow-y: auto;
+}
+.list li{
+    padding: 10px 15px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.list li.selected{
+    background-color: #a5c6d6;
+    color: white;
+    font-weight: bold;
+}
+
+
+
+@media (max-width: 500px) {
+    #inputNameValue {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+    .button{
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+    .list li{
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+    .button-container{
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .button-container .button{
+        width: 100%;
+        margin: 5px 0;
+    }
+    .list-container{
+        width: 100%;
+    }
+    .list{
+        max-height: 300px;
+        font-size: 14px;
+        padding: 0;
+    }
+}
