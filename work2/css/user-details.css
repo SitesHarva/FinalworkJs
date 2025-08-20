@@ -1,0 +1,44 @@
+#user-details-container{
+    padding: 20px;
+}
+
+.user-info-block{
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.user-post-btn{
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    padding: 10px;
+    background-color: #824caf;
+    color: #fff;
+    cursor: pointer;
+    border: none;
+}
+
+.posts-grid{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+.post-item{
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+    min-height: 80px;
+}
+
+.post-item button{
+    margin-top: 5px;
+    padding: 5px 8px;
+    color: #fff;
+    cursor: pointer;
+    border: none;
+    background-color: #824caf;
+}
